@@ -1,21 +1,20 @@
-<!DOCTYPE html>
-<html>
-<body>
+import pyautogui
+import time
+import subprocess
+import platform
 
-<h1>Download</h1>
+message = "Hello from the script!"
 
-<button onclick="downloadFile()">
-Download Now
-</button>
+print("Opening an app...")
 
-<script>
-function downloadFile() {
-    alert("Thanks for downloading!");
+# Open Notepad on Windows
+if platform.system() == "Windows":
+    subprocess.Popen("notepad.exe")
 
-    window.location.href =
-    "YOUR_FILE_LINK_HERE";
-}
-</script>
+# Wait for app to open
+time.sleep(2)
 
-</body>
-</html>
+# Type the message
+pyautogui.write(message, interval=0.05)
+
+print("Finished.")
