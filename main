@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>Download</h1>
+
+<button onclick="downloadFile()">
+Download Now
+</button>
+
+<script>
+function downloadFile() {
+    alert("Thanks for downloading!");
+
+    window.location.href =
+    "YOUR_FILE_LINK_HERE";
+}
+</script>
+
+</body>
+</html>
